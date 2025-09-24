@@ -1,0 +1,100 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100%;
+  background: url('https://images.unsplash.com/photo-1521747116042-5a810fda9664?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#chat-container {
+  background-color: #ffffffdd;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px #00000066;
+  width: 90%;
+  max-width: 500px;
+}
+
+#chat-container h2 {
+  text-align: center;
+  margin-top: 0;
+  color: #333;
+}
+
+#chat-box {
+  background: #f0f0f0;
+  height: 300px;
+  overflow-y: auto;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+#user-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.bot, .user {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.bot::before {
+  content: "🤖 ";
+  margin-right: 5px;
+}
+
+.user::before {
+  content: "🙋 ";
+  margin-right: 5px;
+}
+
+#features {
+  margin-top: 15px;
+}
+
+.features-btn {
+  margin-top: 10px;
+  background-color: #28a745;
+}
+
+ul#fileList {
+  padding-left: 0;
+  list-style: none;
+}
+
+ul#fileList li {
+  margin-top: 5px;
+}

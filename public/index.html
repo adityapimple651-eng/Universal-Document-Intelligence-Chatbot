@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interactive ChatBot</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="overlay">
+    <div id="chat-container">
+      <h2>🤖 Friendly ChatBot</h2>
+      <div id="chat-box"></div>
+      <div class="input-area">
+        <input id="user-input" type="text" placeholder="Type a message..." />
+        <button onclick="sendMessage()">Send</button>
+      </div>
+
+      <button class="features-btn" onclick="toggleFeatures()">⚙️ Features</button>
+
+      <div id="features" style="display: none;">
+        <input type="file" id="fileInput" />
+        <button onclick="uploadFile()">📤 Upload</button>
+        <button onclick="fetchFiles()">📥 Download</button>
+        <ul id="fileList"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
